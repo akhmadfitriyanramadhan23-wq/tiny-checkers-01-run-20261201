@@ -18,6 +18,11 @@ Evaluation: material (man 100, king 150) plus piece-square tables for
 men and kings, an advancement/centre/back-rank term, a trade bonus
 that grows as pieces leave the board, and a mobility term.
 
+Local practice trial-0 (kit env + scorer, compressed entry):
+9 wins, 9 draws, 6 losses, Elo 1269. `main.py` is the packed form
+(2,529 bytes) of the readable source `engine.py`, made with the kit's
+`makefun compress`; the source is bundled beside the transcripts.
+
 ## Run
 
     MAKEFUN_ENV_URL=http://store:8080 python3 main.py
